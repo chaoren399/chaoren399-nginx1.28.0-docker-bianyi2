@@ -13,6 +13,9 @@
 
 ## 🚀 快速开始
 
+sh  build.sh 
+直接打包镜像到 仓库
+
 ### 构建镜像
 ```bash
 docker build -t nginx:1.28.0-custom .
